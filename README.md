@@ -1,3 +1,14 @@
+## DMG Files
+
+Horos_4.0.1_arm64.dmg
+https://d3nw21jv18xd16.cloudfront.net/Horos_4.0.1_arm64.dmg
+
+Horos4.0.0.dmg
+https://d3nw21jv18xd16.cloudfront.net/Horos4.0.0.dmg
+
+Horos3.3.6.dmg
+https://d3nw21jv18xd16.cloudfront.net/Horos3.3.6.dmg
+
 ## Build instructions
 
 ### Prerequisites
